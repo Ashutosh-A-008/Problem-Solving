@@ -1,2 +1,2 @@
 # Problem-Solving
-Solutions for various Coding Competitions and Practice Problems across multiple Coding platforms.
+Solutions for various Problems across multiple Coding platforms in C++,C,Python and Java.
